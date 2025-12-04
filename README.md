@@ -44,15 +44,15 @@
                 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanushpandian&theme=dark" alt="dhanushpandian" />
             </td>
             <td align="center">
-                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushpandian&theme=gruvbox&show_icons=true" alt="dashdhanush" />
+                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushpandian&theme=gruvbox&show_icons=true" alt="dhanushpandian" />
             </td>
         </tr>
         <tr>
             <td align="center">
-                <img src="https://github-readme-stats.vercel.app/api?username=dhanushpandian&show_icons=true&locale=en&theme=dark" alt="dashdhanush" />
+                <img src="https://github-readme-stats.vercel.app/api?username=dhanushpandian&show_icons=true&locale=en&theme=dark" alt="dhanushpandian" />
             </td>
             <td align="center">
-                <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dhanushpandian&show_icons=true&locale=en&layout=compact&theme=dark" alt="dashdhanush" />
+                <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dhanushpandian&show_icons=true&locale=en&layout=compact&theme=dark" alt="dhanushpandian" />
             </td>
         </tr>
     </table>
